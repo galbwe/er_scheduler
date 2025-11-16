@@ -1,0 +1,12 @@
+[package]
+name = "er_scheduler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.11.0"
+bcrypt = "0.17.1"
+diesel = { version = "2.3.3", features = ["postgres", "r2d2"] }
+dotenvy = "0.15.7"
+r2d2 = "0.8.10"
+serde = { version = "1.0.228", features = ["derive"] }
