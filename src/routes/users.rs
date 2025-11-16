@@ -1,7 +1,6 @@
 use crate::db;
 
-use actix_web::{HttpResponse, Responder, error, get, post, web};
-use diesel::PgConnection;
+use actix_web::{HttpResponse, Responder, error, web};
 
 // TODO: define DbPool type
 
