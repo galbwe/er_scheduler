@@ -1,4 +1,4 @@
-use crate::db::{self, models::NewUser};
+use crate::db;
 
 use actix_web::{HttpResponse, Responder, error, web};
 use serde::Deserialize;
