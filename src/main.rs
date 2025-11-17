@@ -12,6 +12,7 @@ async fn main() -> io::Result<()> {
         App::new()
             .app_data(web::Data::new(pool.clone()))
             .route("/users", web::get().to(routes::users::list_users))
+            .route("/users", web::post().to(routes::users::create_user))
     })
     .bind(("127.0.0.1", 8080))?
     .run()

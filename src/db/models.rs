@@ -9,6 +9,7 @@ use serde::Serialize;
 pub struct User {
     pub id: i32,
     pub email: String,
+    #[serde(skip_serializing)]
     pub password_hash: String,
     pub full_name: Option<String>,
     pub first_name: Option<String>,
