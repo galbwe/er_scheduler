@@ -1,5 +1,6 @@
 mod db;
 mod routes;
+mod scheduler;
 
 use actix_web::{App, HttpServer, web};
 use std::io;
